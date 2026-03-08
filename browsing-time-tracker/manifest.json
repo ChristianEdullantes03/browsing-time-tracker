@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "Browsing Time Tracker",
+    "version": "1.0",
+    "description": "Counts how long you browse the web.",
+    "permissions": ["storage"],
+    "background": {
+      "service_worker": "background.js"
+    },
+    "action": {
+      "default_popup": "popup.html"
+    }
+  }
